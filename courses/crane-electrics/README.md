@@ -45,6 +45,7 @@
 - [Шаблоны для работы](templates/README.md)
 - [Связанный курс по механике кранов](../cranes-ptm/README.md)
 - [Следующий фундамент: Электроника с нуля](../electronics-fundamentals/README.md)
+- [Дальше по лестнице: Робототехника с нуля](../robotics-from-scratch/README.md)
 
 ## Как применять на работе (очень практично)
 
