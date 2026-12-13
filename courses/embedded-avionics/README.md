@@ -44,6 +44,7 @@
 - [Авиастроение и авионика](../aviation-avionics/README.md)
 - [Робототехника с нуля](../robotics-from-scratch/README.md)
 - [Электроника с нуля](../electronics-fundamentals/README.md)
+- [Практика: Дроны на практике](../drones-practice/README.md)
 
 ## Шаблоны
 
@@ -98,6 +99,12 @@
 - [ ] [04. Верификация и сертификация ПО](L4-legend/04-verification-and-certification.md)
 - [ ] [05. Мост к авионике и робототехнике](L4-legend/05-bridge-to-avionics-and-robotics.md)
 - [ ] [06. Капстоун: надёжная встроенная система](L4-legend/06-capstone.md)
+
+---
+
+## Квизы для самопроверки
+
+- [Все квизы курса](quizzes/README.md)
 
 ---
 

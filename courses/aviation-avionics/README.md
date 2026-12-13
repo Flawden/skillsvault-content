@@ -42,6 +42,7 @@
 - [Робототехника с нуля](../robotics-from-scratch/README.md)
 - [Электрика и электропривод кранов](../crane-electrics/README.md)
 - [Краны и ПТМ](../cranes-ptm/README.md)
+- [Практика: Дроны на практике](../drones-practice/README.md)
 
 ## Что пригодится (практика)
 
@@ -96,6 +97,12 @@
 - [ ] [04. От хобби к профессии](L4-legend/04-from-hobby-to-industry.md)
 - [ ] [05. Мост к робототехнике и кранам](L4-legend/05-bridge-to-robotics-and-cranes.md)
 - [ ] [06. Капстоун: мини-авиационная система](L4-legend/06-capstone.md)
+
+---
+
+## Квизы для самопроверки
+
+- [Все квизы курса](quizzes/README.md)
 
 ---
 
