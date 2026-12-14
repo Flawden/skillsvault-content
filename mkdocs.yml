@@ -76,6 +76,7 @@ not_in_nav: |
   /cheatsheets/**
   /capstone/**
   /plan/**
+  /flashcards/**
   /obsidian/**
   /README.md
   /START-HERE.md
@@ -94,6 +95,7 @@ nav:
       - Дроны на практике: courses/drones-practice/README.md
   - После курсов:
       - План обучения: plan/README.md
+      - Флеш-карточки: flashcards/README.md
       - Портфель проектов: portfolio/README.md
       - Итоговые экзамены: assessments/README.md
       - Трекер прогресса: assessments/progress-tracker.md
