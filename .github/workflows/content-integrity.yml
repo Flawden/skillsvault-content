@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 2
 
       - name: Verify frozen hashes and manifests
-        run: python tools/verify_content_integrity.py
+        run: python archive/tools/verify_content_integrity.py
 
       - name: Prevent edits/deletes inside existing frozen versions
         if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'

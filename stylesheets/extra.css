@@ -1,0 +1,22 @@
+/* Mermaid-схемы: светлая подложка, чтобы читались в любой теме. */
+.mermaid-diagram {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 1rem 0;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.mermaid-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.mermaid-diagram.mermaid-error {
+  color: #b00020;
+  background: #fff3f3;
+  text-align: left;
+  white-space: pre-wrap;
+}

@@ -42,6 +42,8 @@ COPY_EXT = {
     ".webp",
     ".ico",
     ".pdf",
+    ".css",
+    ".js",
 }
 
 
