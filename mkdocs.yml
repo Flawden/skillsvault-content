@@ -1,0 +1,96 @@
+site_name: SkillVault
+site_description: >-
+  Курсы «с нуля до легенды»: краны и ПТМ, электрика, электроника,
+  робототехника, авионика, встроенные системы и дроны.
+site_url: https://flawden.github.io/skillsvault-content/
+docs_dir: .site-src
+site_dir: site
+use_directory_urls: true
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+
+exclude_docs: |
+  /README.md
+  _assets/
+
+not_in_nav: |
+  /courses/**
+  /portfolio/**
+  /assessments/**
+  /cheatsheets/**
+  /capstone/**
+  /plan/**
+  /obsidian/**
+  /README.md
+  /START-HERE.md
+  /00-start-here.md
+
+nav:
+  - Старт: index.md
+  - Лестница: START-HERE.md
+  - Курсы:
+      - Краны и ПТМ: courses/cranes-ptm/README.md
+      - Электрика кранов: courses/crane-electrics/README.md
+      - Электроника с нуля: courses/electronics-fundamentals/README.md
+      - Робототехника: courses/robotics-from-scratch/README.md
+      - Авиастроение и авионика: courses/aviation-avionics/README.md
+      - Встроенные системы, RTOS: courses/embedded-avionics/README.md
+      - Дроны на практике: courses/drones-practice/README.md
+  - После курсов:
+      - План обучения: plan/README.md
+      - Портфель проектов: portfolio/README.md
+      - Итоговые экзамены: assessments/README.md
+      - Трекер прогресса: assessments/progress-tracker.md
+      - Шпаргалки: cheatsheets/README.md
+      - Сквозной капстоун: capstone/README.md
+  - Obsidian: obsidian/README.md

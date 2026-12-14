@@ -21,3 +21,8 @@ secrets/
 # Python
 __pycache__/
 *.pyc
+
+# Site build
+site/
+.site-src/
+
